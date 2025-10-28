@@ -1,0 +1,108 @@
+# Welcome to your Lovable project
+
+## Project info
+
+**URL**: https://lovable.dev/projects/156ee68d-fce5-40f1-99bb-81a935ede134
+
+## How can I edit this code?
+
+There are several ways of editing your application.
+
+**Use Lovable**
+
+Simply visit the [Lovable Project](https://lovable.dev/projects/156ee68d-fce5-40f1-99bb-81a935ede134) and start prompting.
+
+Changes made via Lovable will be committed automatically to this repo.
+
+**Use your preferred IDE**
+
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+
+Follow these steps:
+
+```sh
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
+
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
+
+# Step 3: Install the necessary dependencies.
+npm i
+
+# Step 4: Start the development server with auto-reloading and an instant preview.
+npm run dev
+```
+
+**Edit a file directly in GitHub**
+
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
+
+**Use GitHub Codespaces**
+
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
+
+## What technologies are used for this project?
+
+This project is built with:
+
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
+
+## How can I deploy this project?
+
+Simply open [Lovable](https://lovable.dev/projects/156ee68d-fce5-40f1-99bb-81a935ede134) and click on Share -> Publish.
+
+## Can I connect a custom domain to my Lovable project?
+
+Yes, you can!
+
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+## Local run (frontend + backend)
+
+Quick steps to run both services locally for development:
+
+1. Install dependencies in the project root (the folder that contains `package.json`) and the `server` folder:
+
+```powershell
+cd "c:\Users\sai\Downloads\intern-insight-vault-main (2)\intern-insight-vault-main\intern-insight-vault-main"
+npm install
+cd server
+npm install
+cd ..
+```
+
+2. Start the backend API (the server will fall back to in-memory data when `MONGODB_URI` is not set):
+
+```powershell
+cd server
+npm start
+# or for auto-reload during development:
+npm run dev
+```
+
+3. Start the frontend dev server:
+
+```powershell
+cd ..
+npm run dev
+```
+
+Notes:
+- The backend listens by default on port 4000. The frontend Vite dev server runs on port 8080.
+- If you want the backend to use MongoDB Atlas, set `MONGODB_URI` in `server/.env`.
+- ESLint rules were relaxed to avoid blocking development; consider tightening the rules and adding types later.
